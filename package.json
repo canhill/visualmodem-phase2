@@ -1,0 +1,10 @@
+{
+  "name": "visualmodem-phase2",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "start": "PORT=5444 python3 server.py",
+    "check": "node --check src/main.js"
+  },
+  "dependencies": {}
+}
